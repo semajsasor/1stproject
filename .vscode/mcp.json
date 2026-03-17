@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "blender-local": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/src/server.mjs"
+      ],
+      "env": {
+        "BLENDER_PATH": "C:\\Program Files\\Blender Foundation\\Blender 5.0\\blender.exe"
+      }
+    }
+  }
+}

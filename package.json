@@ -1,0 +1,17 @@
+{
+  "name": "blender-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local STDIO MCP server for Blender automation",
+  "type": "module",
+  "bin": {
+    "blender-mcp-server": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/server.mjs",
+    "check": "node ./scripts/check-server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
